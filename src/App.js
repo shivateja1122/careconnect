@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AuthProvider } from './contexts/AuthContext';
 import Navbar from './components/shared/Navbar';
 import Footer from './components/shared/Footer';
@@ -53,6 +54,7 @@ function App() {
           </main>
           <Footer />
           <Toaster position="top-right" />
+          <SpeedInsights />
         </div>
       </Router>
     </AuthProvider>
